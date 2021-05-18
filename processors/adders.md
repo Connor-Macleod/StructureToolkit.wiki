@@ -4,8 +4,6 @@ They will focus on edge cases that are not possible with the vanilla `minecraft:
 
 Some will use tags and allow for great mod compatibility, making it look like they were part of your structure all along.
 
-[Read more about Random Type here.](../util/random_type.md)
-
 ##Ceiling Attachment
 Ceiling attachment's main purpose is to replace air with the given block ONLY when there is a full block above it.
 ###Format
@@ -13,7 +11,7 @@ Ceiling attachment's main purpose is to replace air with the given block ONLY wh
 * `block`: The namespaced ID of the block that needs to be placed.
 * `needs_wall`: Does it also require at least 1 wall to be present? Defaults to false.
 * `rarity`: The numerical chance between 0 and 1 for the block to be replaced. Defaults to 1.
-* `random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to BLOCK.
+* `random_type`: [Random Type](../util/random_type.md)., depending on how much density you need. Defaults to BLOCK.
 ###Usage
 Ceiling attachment allows for placing blocks to the ceiling. Examples are lanterns and cobwebs.
 ###Example
@@ -32,7 +30,7 @@ The Lily Pads processor will add blocks to all fluid blocks, including waterlogg
 ###Format
 * `processor_type`: "structure_toolkit:lily_pads"
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to BLOCK.
+* `random_type`: [Random Type](../util/random_type.md)., depending on how much density you need. Defaults to BLOCK.
 ###Usage
 You add Lily Pads...
 To water surfaces...
@@ -55,8 +53,8 @@ The exclusion list can be used to exclude blocks from being selected. If your ex
 * `processor_type`: "structure_toolkit:mushrooms"
 * `exclusion_list`: A list of block IDs that should be excluded from the selector
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to BLOCK.
-* `mushroom_random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to PIECE.
+* `random_type`: [Random Type](../util/random_type.md)., depending on how much density you need. Defaults to BLOCK.
+* `mushroom_random_type`: [Random Type](../util/random_type.md)., depending on how much variety you need. Defaults to PIECE.
 ###Usage
 The mushroom random type is used to select the mushroom. This different random is necessary to allow for finegrained control. PIECE is set as the default, so that same type mushrooms always appear in groups close to eachother.
 
@@ -77,8 +75,8 @@ The snow processor will place one or more layers of snow over all blocks.
 * `processor_type`: "structure_toolkit:snow"
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
 * `max_height`: The max height of the snow. Defaults to 2.
-* `random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to BLOCK.
-* `height_random_type`: BLOCK, PIECE or STRUCTURE, for. Defaults to BLOCK.
+* `random_type`: [Random Type](../util/random_type.md)., depending on how much density you need. Defaults to BLOCK.
+* `height_random_type`: [Random Type](../util/random_type.md)., for randomizing the height. Defaults to BLOCK.
 ###Usage
 Snow. Use it primarily on outside structures. A future version might introduce one that also works when your structure has indoor parts. Sadly for now this is not supported.
 
@@ -103,7 +101,7 @@ The vines processor will place vines on those locations where it fits. Works for
 * `attach_to_wall`: Is walls ok to attach vines to? Defaults to true.
 * `attach_to_ceiling`: Is ceiling ok to attach vines to? Defaults to true.
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `random_type`: BLOCK, PIECE or STRUCTURE, depending on how much variety you need. Defaults to BLOCK.
+* `random_type`: [Random Type](../util/random_type.md)., depending on how much density you need. Defaults to BLOCK.
 ###Usage
 Ideal to give your structure a bit more age, or more jungle feeling.
 

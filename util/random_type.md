@@ -10,4 +10,9 @@ The PIECE type is only applicable for multi piece jigsaw structures. In single p
 This level of randomness is ideal if you have a bigger structure and want something to happen in one piece, but not in other pieces. For example, a room with the more than 1 spawner spawning the same mobs, or a village road with a patch of identical flowers.
 
 ##STRUCTURE
-The STRUCTURE type will always result in the same random value, no matter for which block it runs. Perfect for selecting a specific building material from a list. Think building a house with multiple types of wood.
+The STRUCTURE type will always result in the same random value for the whole structure, no matter for which block it runs. Perfect for selecting a specific building material from a list. Think building a house with multiple types of wood.
+
+##WORLD
+The WORLD type is primarily used if you're interested in making something unique per world. Use this to make something very common/rare in your world. An example would be to replace every wood block in your world with only one of a choice.
+
+The WORLD type is likely best used in conjuction with other mods that allow you to influence the world. This could allow you to make worlds with a very unique behaviour.
