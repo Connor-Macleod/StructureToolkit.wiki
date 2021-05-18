@@ -11,7 +11,7 @@ First and foremost this mod adds a ton of processors. All aimed at adding variet
 Random in the processors has been rewritten from the ground up. The vanilla randomness breaks when you try to replace the same block twice with the same rarity.
 To that end, all randomness can be controlled to be either on the block level, the piece level, or the structure level.
 Every processor will have its own random seed adjustment, to prevent 100% overlap.
-This finegrained control will allow to decide per processor how big you want its effect to be.
+This fine-grained control will allow to decide per processor how big you want its effect to be.
 
 #Building A Structure
 What this mod is not about: Helping you actually build your structure. For that, I will point you to the amazing Structure Tutorial Mod, by TelepathicGrunt.
